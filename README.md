@@ -2,7 +2,7 @@
 
 Aplicación de escritorio en Python para **abrir cuentas, depositar, retirar y consultar saldo e historial**. Los datos se guardan en SQLite (`banco.db`) y siguen disponibles al cerrar y volver a abrir el programa.
 
-**Autor:** Kevin Blas Hernandez — Redes Digitales
+**Autor:** Kevin Blas — Redes Digitales
 
 ![Ventana principal](capturas/ventana_principal.png)
 
@@ -18,7 +18,7 @@ Aplicación de escritorio en Python para **abrir cuentas, depositar, retirar y c
 ### Pasos
 ```bash
 # 1. Descargar el proyecto
-git clone https://github.com/USUARIO/sistema-bancario.git
+git clone https://github.com/KevinB54/sistema-bancario.git
 cd sistema-bancario
 
 # 2. Inicializar la base de datos (elige una)
